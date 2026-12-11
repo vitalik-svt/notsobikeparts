@@ -100,7 +100,8 @@ jobs:
 
   e2e-tests:
     name: E2E Tests
-    runs-on: ubuntu-latest
+    # ubuntu-latest уже 26.04, Playwright 1.58 под неё браузеры не ставит
+    runs-on: ubuntu-24.04
     needs: [lint, typecheck]
     env:
       ORDER_SUCCESS_SECRET: ${{ secrets.ORDER_SUCCESS_SECRET }}

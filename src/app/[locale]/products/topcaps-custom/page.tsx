@@ -17,6 +17,7 @@ import RowWrapper from "@/components/RowWrapper/RowWrapper";
 import SectionInfoBlock from "@/components/SectionInfoBlock/SectionInfoBlock";
 import SegmentedControl from "@/components/SegmentedControl/SegmentedControl";
 import Select from "@/components/Select";
+import TopcapCustomPriceTable from "@/components/TopcapCustomPriceTable/TopcapCustomPriceTable";
 import useFormattedPrice from "@/hooks/useFormattedPrice";
 import { useTopcapCustomPrice } from "@/hooks/useTopcapCustomPrice";
 import type { TopcapCustomColor, TopcapCustomThickness} from "@/hooks/useTopcapsData";
@@ -144,10 +145,6 @@ export default function TopcapsCustomPage() {
             <SectionInfoBlock title={tTopcap(`topcaps.custom.manufacturing_time.title`)}>
                 <p>{tTopcap(`topcaps.custom.manufacturing_time.description`)}</p>
             </SectionInfoBlock>
-            <SectionInfoBlock title={tTopcap(`topcaps.custom.production.title`)}>
-                <p className="mb-2">{tTopcap(`topcaps.custom.production.description.1`)}</p>
-                <p>{tTopcap(`topcaps.custom.production.description.2`)}</p>
-            </SectionInfoBlock>
             <SectionInfoBlock title={tTopcap(`topcaps.custom.template.title`)}>
                 <p className="mb-2">
                     <Trans
@@ -160,6 +157,10 @@ export default function TopcapsCustomPage() {
                 </p>
                 <p className="mb-2">{tTopcap(`topcaps.custom.template.description.2`)}</p>
                 <p>{tTopcap(`topcaps.custom.template.description.3`)}</p>
+            </SectionInfoBlock>
+            <SectionInfoBlock title={tTopcap(`topcaps.custom.production.title`)}>
+                <p className="mb-4">{tTopcap(`topcaps.custom.production.description.1`)}</p>
+                <TopcapCustomPriceTable />
             </SectionInfoBlock>
         </ProductPage>
     );

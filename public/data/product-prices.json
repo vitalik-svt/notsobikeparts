@@ -1,7 +1,7 @@
 {
   "topcaps": {
     "serial": { "ru": 2000, "en": 20 },
-    "custom": { "ru": 4000, "en": 30 },
+    "custom": { "ru": 4000, "en": 35 },
     "titanium-bolt": { "ru": 200, "en": 3 },
     "custom-color": { "ru": 500, "en": 5 },
     "thick": { "ru": 500, "en": 5 },
